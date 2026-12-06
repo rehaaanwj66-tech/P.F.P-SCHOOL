@@ -7,6 +7,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: "pak-flag-school-erp (2)"
 
     steps:
       - name: Checkout code
@@ -28,4 +31,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: "pak-flag-school-erp (2)/app/build/outputs/apk/debug/app-debug.apk"
