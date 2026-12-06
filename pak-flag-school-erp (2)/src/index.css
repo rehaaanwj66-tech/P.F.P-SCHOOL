@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+    --font-sans: "DM Sans", "Noto Sans Arabic", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --erp-primary: #0B1F3A;
+    --erp-primary-hover: #13315C;
+    --erp-primary-deep: #071529;
+    --erp-primary-border: #1E3A5F;
+    --erp-accent: #D97706;
+    --erp-accent-hover: #B45309;
+    --erp-accent-soft: rgba(217, 119, 6, 0.14);
+    --erp-accent-text: #FCD34D;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.erp-chrome-bg {
+  background-color: var(--erp-primary);
+  border-color: var(--erp-primary-border);
+  transition: background-color 240ms ease, border-color 240ms ease;
+}
+
+.erp-chrome-deep {
+  background-color: var(--erp-primary-deep);
+}
+
+.erp-accent-bg {
+  background-color: var(--erp-accent);
+  transition: background-color 200ms ease;
+}
+
+.erp-accent-bg:hover {
+  background-color: var(--erp-accent-hover);
+}
+
+.erp-accent-fg {
+  color: var(--erp-accent-text);
+}
+
+.erp-primary-btn {
+  background-color: var(--erp-primary);
+  color: #ffffff;
+  transition: background-color 200ms ease;
+}
+
+.erp-primary-btn:hover {
+  background-color: var(--erp-primary-hover);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.font-urdu {
+  font-family: "Noto Sans Arabic", "DM Sans", sans-serif;
+  direction: rtl;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 8mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-break {
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .print-avoid-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}

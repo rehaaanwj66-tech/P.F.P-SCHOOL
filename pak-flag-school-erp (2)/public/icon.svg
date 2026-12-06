@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0B1F3A" />
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#E68A00" stroke-width="10" />
+  <circle cx="256" cy="256" r="192" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.35" />
+  <!-- Shield -->
+  <path d="M256 108 L368 152 V254 C368 326 318 378 256 404 C194 378 144 326 144 254 V152 Z" fill="#13315C" stroke="#E68A00" stroke-width="8" />
+  <!-- Pak Flag Accent Strip inside shield left -->
+  <path d="M152 158 L192 142 V328 C168 306 152 280 152 254 Z" fill="#FFFFFF" fill-opacity="0.92" />
+  <path d="M192 142 L256 116 L360 158 V254 C360 320 314 368 256 394 C228 380 206 356 192 328 Z" fill="#15803D" />
+  <!-- Crescent & Star -->
+  <circle cx="272" cy="204" r="38" fill="#FFFFFF" />
+  <circle cx="285" cy="196" r="31" fill="#15803D" />
+  <polygon points="304,178 308,190 320,190 310,197 314,209 304,202 294,209 298,197 288,190 300,190" fill="#FFFFFF" />
+  <!-- Open Book -->
+  <path d="M198 282 C222 272 246 276 256 286 C266 276 290 272 314 282 V334 C290 324 266 328 256 338 C246 328 222 324 198 334 Z" fill="#F59E0B" stroke="#FFFFFF" stroke-width="4" />
+  <line x1="256" y1="286" x2="256" y2="338" stroke="#0B1F3A" stroke-width="4" />
+</svg>

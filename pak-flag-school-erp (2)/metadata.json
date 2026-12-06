@@ -1,0 +1,6 @@
+{
+  "name": "PAK FLAG SCHOOL ERP",
+  "description": "Complete School Management ERP for Pak Flag Public School Saleem Khel Mianwali — Admissions, Attendance, QR Scanner, Fee Challans, Roll Number Slips, ID Cards, Result Cards, Staff & Accounts.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
